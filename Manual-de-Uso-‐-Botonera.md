@@ -1,6 +1,3 @@
-
-# Botonera
-
 <img align="left" width="350" height="600" src="https://github.com/Patricio1Labra/SimuladorCIMUBB/assets/93362449/4401f36a-d2dc-4645-a799-a21bda352da1" style="padding-right: 25px;"></img>
 1. **XYZ/Joints:**
 1. **Speed:**
