@@ -20,16 +20,16 @@
 1. **Run:**
 1. **Control On/Off:**
 1. **Abort:**
-1. **X+/Base:**
-1. **Y+/Shoulder:**
-1. **Z+/Elbow:**
-1. **Pitch:**
-1. **Roll:**
-1. **X-/Base:**
-1. **Y-/Shoulder:**
-1. **Z-/Elbow:**
-1. **Pitch:**
-1. **Roll** &#x2940;**:**
+1. **X+/Base &#9664; :**
+1. **Y+/Shoulder &#9650; :**
+1. **Z+/Elbow &#9650; :**
+1. **Pitch &#9650; :**
+1. **Roll &#x2941; :**
+1. **X-/Base &#9654; :**
+1. **Y-/Shoulder &#9660; :**
+1. **Z-/Elbow &#9660; :**
+1. **Pitch &#9660; :**
+1. **Roll &#x2940; :**
 1. **1/Axis 7  [+]:**
 1. **2/Axis 8  [+]:**
 1. **3/Axis 9  [+]:**
