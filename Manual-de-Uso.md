@@ -15,3 +15,33 @@
 1. **Interruptor Cinta Transportadora:** Permite activar o desactivar la función de la cinta transportadora.
 # Botonera
 ![simulacion - copia](https://github.com/Patricio1Labra/SimuladorCIMUBB/assets/93362449/4401f36a-d2dc-4645-a799-a21bda352da1)
+1. **XYZ/Joints:**
+1. **Speed:**
+1. **Run:**
+1. **Control On/Off:**
+1. **Abort:**
+1. **X+/Base:**
+1. **Y+/Shoulder:**
+1. **Z+/Elbow:**
+1. **Pitch:**
+1. **Roll:**
+1. **X-/Base:**
+1. **Y-/Shoulder:**
+1. **Z-/Elbow:**
+1. **Pitch:**
+1. **Roll &#x2940;:**
+1. **1/Axis 7  [+]:**
+1. **2/Axis 8  [+]:**
+1. **3/Axis 9  [+]:**
+1. **4/Axis 10 [+]:**
+1. **5/Axis 11 [+]:**
+1. **6/Axis 7  [-]:**
+1. **7/Axis 8  [-]:**
+1. **8/Axis 9  [-]:**
+1. **9/Axis 10 [-]:**
+1. **0/Axis 11 [-]:**
+1. **Open/Close:**
+1. **Record Position:**
+1. **Go Position:**
+1. **Group Select:**
+1. **Enter:**
