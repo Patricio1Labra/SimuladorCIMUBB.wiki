@@ -7,6 +7,7 @@
 1. **Pantalla Completa:** Permite al usuario cambiar entre el modo pantalla completa y el modo ventana.
 1. **Salir:** Permite al usuario salir de la aplicacion.
 
+
 # Interfaz dentro de la simulación
 ![simulacion](https://github.com/Patricio1Labra/SimuladorCIMUBB/assets/93362449/23e27f8c-6710-43d8-a766-3652aac2561d)
 1. **Pausar:** Pausa la simulación actual y vuelve al menú principal.
